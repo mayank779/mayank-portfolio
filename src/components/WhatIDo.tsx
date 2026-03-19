@@ -87,22 +87,25 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>FRONTEND</h3>
-              <h4>Building Interactive UIs</h4>
+              <h3>WEB DEVELOPMENT</h3>
+              <h4>Responsive Websites, CMS & E-Commerce</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                Developing SEO-friendly corporate and e-commerce websites with
+                modern UI/UX, scalable CMS architecture, optimized navigation
+                flow, and consistent performance across mobile and desktop.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Angular</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">HTML</div>
+                <div className="what-tags">CSS</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Material UI</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">Bootstrap</div>
+                <div className="what-tags">SASS</div>
+                <div className="what-tags">WordPress</div>
+                <div className="what-tags">Shopify</div>
+                <div className="what-tags">Responsive Design</div>
+                <div className="what-tags">SEO Optimization</div>
+                <div className="what-tags">Microsoft Clarity</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +129,26 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>AI AUTOMATION & INTEGRATION</h3>
+              <h4>Chatbots, Workflows, Data & Deployment</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Delivering AI-powered chatbot and automation solutions with API
+                triggers, conditional logic, data processing, and deployment
+                pipelines to improve operations and reduce manual support work.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">NestJS</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Microservices</div>
-                <div className="what-tags">Python</div>
+                <div className="what-tags">n8n</div>
+                <div className="what-tags">ChatGPT API</div>
+                <div className="what-tags">MCP Server</div>
+                <div className="what-tags">Supabase</div>
+                <div className="what-tags">Render</div>
+                <div className="what-tags">API Integration</div>
+                <div className="what-tags">Web Scraping</div>
+                <div className="what-tags">Figma</div>
+                <div className="what-tags">Canva</div>
+                <div className="what-tags">Jira</div>
+                <div className="what-tags">GitHub</div>
               </div>
               <div className="what-arrow"></div>
             </div>

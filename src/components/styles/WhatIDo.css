@@ -316,11 +316,12 @@
 @media only screen and (max-width: 900px) {
   .whatIDO {
     flex-direction: column;
+    padding-top: 20px;
   }
   .what-box h2 {
-    margin: 50px 0;
-    font-size: 55px;
-    line-height: 53px;
+    margin: 24px 0 34px;
+    font-size: clamp(34px, 10vw, 52px);
+    line-height: 1;
   }
   .what-box:first-child {
     justify-content: left;
@@ -342,7 +343,7 @@
   }
   .what-content h5,
   .what-content-flex {
-    opacity: 0;
+    opacity: 1;
     transition: 0.3s;
   }
   .what-noTouch:hover h5,
@@ -352,26 +353,32 @@
     opacity: 1;
   }
   .what-content {
-    padding: 30px;
+    padding: 22px;
   }
   .what-content p {
-    font-size: 11px;
+    font-size: 13px;
+    line-height: 1.45;
   }
   .what-noTouch:hover,
   .what-content-active {
-    padding: 10px 30px;
+    padding: 14px 22px;
   }
   .what-tags {
-    font-size: 11px;
+    font-size: 12px;
+    padding: 4px 8px;
   }
 
   .what-noTouch:hover ~ .what-content,
   .what-box-in:hover .what-noTouch:not(:hover),
   .what-content.what-sibling {
-    padding: 5px 30px;
+    padding: 8px 22px;
   }
   .what-content h3 {
-    font-size: 25px;
+    font-size: 22px;
+  }
+  .what-content h4 {
+    font-size: 13px;
+    line-height: 1.35;
   }
 }
 @media only screen and (max-width: 550px) {
@@ -383,6 +390,81 @@
   .what-box {
     max-width: calc(100% - 25px);
     margin: 0;
+  }
+  .what-box:last-child {
+    height: 460px;
+  }
+  .what-box-in {
+    height: 420px;
+  }
+  .what-arrow {
+    width: 20px;
+    height: 20px;
+    bottom: 12px;
+    right: 12px;
+  }
+}
+
+@media only screen and (max-width: 390px) {
+  .what-box h2 {
+    margin: 20px 0 24px;
+  }
+
+  .what-box:last-child {
+    height: 430px;
+  }
+
+  .what-box-in {
+    height: 390px;
+  }
+
+  .what-content {
+    padding: 14px;
+  }
+
+  .what-noTouch:hover,
+  .what-content-active {
+    padding: 12px 14px;
+  }
+
+  .what-content h3 {
+    font-size: 18px;
+  }
+
+  .what-content p {
+    font-size: 12px;
+  }
+
+  .what-tags {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1180px) {
+  .whatIDO {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .what-box {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .what-box h2 {
+    margin: 0 0 40px;
+    font-size: clamp(52px, 8vw, 72px);
+    line-height: 0.95;
+  }
+
+  .what-box-in {
+    margin-left: 0;
+    height: 470px;
+  }
+
+  .what-content {
+    width: min(100%, 620px);
   }
 }
 @media only screen and (min-width: 1950px) {

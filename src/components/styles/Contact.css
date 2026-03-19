@@ -94,7 +94,7 @@ a.contact-social {
 @media only screen and (max-width: 900px) {
   .contact-flex {
     flex-direction: column;
-    gap: 40px;
+    gap: 24px;
   }
 
   .contact-flex p {
@@ -107,10 +107,68 @@ a.contact-social {
 
   .contact-section {
     margin-top: 50px;
-    padding-bottom: 50px;
+    padding-bottom: 30px;
   }
 
   .contact-container {
     width: calc(100% - 25px);
+  }
+
+  .contact-section h3 {
+    font-size: clamp(34px, 10vw, 46px);
+  }
+
+  .contact-box {
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    background: linear-gradient(
+      150deg,
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.015)
+    );
+  }
+
+  a.contact-social {
+    font-size: 18px;
+    padding: 8px 0;
+  }
+
+  .contact-box h2 {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+}
+
+@media only screen and (max-width: 390px) {
+  .contact-container {
+    width: calc(100% - 14px);
+  }
+
+  .contact-box {
+    padding: 12px 10px;
+  }
+
+  .contact-section h3 {
+    font-size: 30px;
+  }
+
+  a.contact-social {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1180px) {
+  .contact-flex {
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  .contact-box {
+    width: calc(50% - 11px);
+  }
+
+  .contact-box:last-child {
+    width: 100%;
   }
 }

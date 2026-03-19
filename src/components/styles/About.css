@@ -24,10 +24,53 @@
 }
 
 .about-me p {
-  font-size: 33px;
-  font-weight: 600;
-  line-height: 36px;
-  letter-spacing: 1px;
+  font-size: clamp(14px, 2.5vw, 33px);
+  font-weight: 540;
+  line-height: 1.5;
+  letter-spacing: 0.2px;
+}
+
+@media only screen and (max-width: 900px) {
+  .about-section {
+    width: 100%;
+  }
+
+  .about-me {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px 0px 0px;
+  }
+
+  .about-me h3 {
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+  }
+
+  .about-me p {
+    font-size: clamp(15px, 3.9vw, 18px);
+    line-height: 1.58;
+    letter-spacing: 0;
+    font-weight: 450;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .about-me {
+    padding-top: 18px;
+  }
+
+  .about-me h3 {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+  }
+
+  .about-me p {
+    font-size: clamp(13px, 4.1vw, 16px);
+    line-height: 1.55;
+    font-weight: 430;
+  }
 }
 
 @media only screen and (min-width: 600px) {

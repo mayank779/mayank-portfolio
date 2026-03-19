@@ -74,6 +74,12 @@ body {
   overflow-x: hidden;
 }
 
+@media screen and (max-width: 1024px) {
+  body {
+    overflow-y: auto;
+  }
+}
+
 .main-body {
   max-width: 100vw;
   overflow-x: hidden;
@@ -133,5 +139,11 @@ body {
 @media screen and (max-width: 900px) {
   .techstack h2 {
     font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container-main {
+    padding-bottom: env(safe-area-inset-bottom);
   }
 }

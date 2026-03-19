@@ -215,8 +215,8 @@
 
 .landing-info h2 {
   margin: 0;
-  margin-top: -20px;
-  margin-left: 20px;
+  margin-top: -6px;
+  margin-left: 0;
   font-family: "Geist", sans-serif;
   font-weight: 600;
   font-size: 32px;
@@ -236,12 +236,12 @@
 h2.landing-info-h2 {
   color: #14b8a6;
   font-size: 42px;
-  width: 120%;
+  width: auto;
   margin: 0;
   font-family: "Geist", sans-serif;
   font-weight: 600;
   position: relative;
-  margin-left: -5px;
+  margin-left: 0;
 }
 
 .landing-h2-2 {
@@ -260,6 +260,16 @@ h2.landing-info-h2 {
       rgba(0, 0, 0, 0) 110%);
   top: 0;
   left: 0;
+}
+
+.landing-role {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1.08;
+}
+
+.landing-role::after {
+  display: none;
 }
 
 @media screen and (min-width: 500px) {
@@ -393,5 +403,88 @@ h2.landing-info-h2 {
 
   h2.landing-info-h2 {
     font-size: 75px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .landing-section {
+    min-height: 85svh;
+  }
+
+  .landing-intro {
+    top: 18%;
+  }
+
+  .landing-intro h2 {
+    font-size: 15px;
+    letter-spacing: 1.2px;
+  }
+
+  .landing-intro h1 {
+    font-size: 31px;
+    line-height: 1.05;
+  }
+
+  .landing-info {
+    bottom: 28px;
+    text-align: left;
+    right: auto;
+    transform: none;
+    left: 0;
+  }
+
+  .landing-info h3 {
+    font-size: 17px;
+    letter-spacing: 1.2px;
+  }
+
+  h2.landing-info-h2 {
+    font-size: clamp(30px, 9vw, 42px);
+    line-height: 1.02;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .landing-intro {
+    top: 20%;
+  }
+
+  .landing-intro h1 {
+    font-size: 27px;
+  }
+
+  .landing-info h3 {
+    font-size: 15px;
+  }
+
+  h2.landing-info-h2 {
+    font-size: 28px;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1180px) {
+  .landing-section {
+    min-height: 82svh;
+  }
+
+  .landing-intro {
+    top: 42%;
+    right: 60%;
+    transform: translate(0, -50%);
+  }
+
+  .landing-info {
+    top: 50%;
+    left: 60%;
+    transform: translate(0, -50%);
+  }
+
+  .landing-intro h1 {
+    font-size: clamp(34px, 3.6vw, 42px);
+    line-height: 1.04;
+  }
+
+  h2.landing-info-h2 {
+    font-size: clamp(40px, 5vw, 52px);
   }
 }
